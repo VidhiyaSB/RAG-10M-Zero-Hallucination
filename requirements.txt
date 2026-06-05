@@ -1,0 +1,10 @@
+mistralai
+sentence-transformers
+faiss-cpu
+rank-bm25
+datasketch
+streamlit
+numpy
+requests
+beautifulsoup4
+torch
